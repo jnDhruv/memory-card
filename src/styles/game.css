@@ -1,0 +1,24 @@
+.playground-grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 10px;
+  place-items: center;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+  border: 1px solid;
+
+  cursor: pointer;
+
+  font-family: "Baloo 2", sans-serif;
+}
+
+.card img {
+  width: 200px;
+}

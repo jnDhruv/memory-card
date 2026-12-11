@@ -1,0 +1,20 @@
+.scoreboard {
+  display: flex;
+  padding: 10px 15px;
+  font-family: "Baloo 2", sans-serif;
+
+  align-items: center;
+}
+
+.scoreboard > * + * {
+  margin-left: 20px;
+}
+
+.scoreboard button {
+  background-color: transparent;
+  cursor: pointer;
+  border: 1px solid red;
+  color: red;
+  border-radius: 5px;
+  padding: 5px;
+}

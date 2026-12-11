@@ -1,0 +1,27 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Baloo 2", sans-serif;
+  padding: 15px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+header button {
+  background-color: transparent;
+  font-size: 100%;
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+header button:hover {
+  background-color: rgb(225, 225, 225);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+header button + button {
+  margin-left: 10px;
+}
